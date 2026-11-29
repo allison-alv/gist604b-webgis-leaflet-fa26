@@ -1,0 +1,382 @@
+{
+  "type": "FeatureCollection",
+  "name": "phoenix_districts_parks_polygons",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Downtown Phoenix Core",
+        "zone_type": "Urban Village Core",
+        "area_sq_mi": 1.65,
+        "description": "Civic, arts, sports, and high-density commercial center of Phoenix."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -112.0825,
+              33.445
+            ],
+            [
+              -112.065,
+              33.445
+            ],
+            [
+              -112.065,
+              33.4625
+            ],
+            [
+              -112.0825,
+              33.4625
+            ],
+            [
+              -112.0825,
+              33.445
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Roosevelt Row Arts District",
+        "zone_type": "Historic & Cultural District",
+        "area_sq_mi": 0.42,
+        "description": "Walkable creative district known for murals, galleries, and local dining."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -112.074,
+              33.4555
+            ],
+            [
+              -112.0605,
+              33.4555
+            ],
+            [
+              -112.0605,
+              33.4622
+            ],
+            [
+              -112.074,
+              33.4622
+            ],
+            [
+              -112.074,
+              33.4555
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Midtown Phoenix",
+        "zone_type": "Urban Corridor District",
+        "area_sq_mi": 2.4,
+        "description": "High-rise office, museum, and residential corridor along Central Avenue."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -112.0825,
+              33.4655
+            ],
+            [
+              -112.065,
+              33.4655
+            ],
+            [
+              -112.065,
+              33.495
+            ],
+            [
+              -112.0825,
+              33.495
+            ],
+            [
+              -112.0825,
+              33.4655
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Encanto Village (Park & Historic District)",
+        "zone_type": "Urban Park & Residential",
+        "area_sq_mi": 1.15,
+        "description": "Includes Encanto Park, golf courses, and Palmcroft/F.Q. Story historic neighborhoods."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -112.0965,
+              33.466
+            ],
+            [
+              -112.083,
+              33.466
+            ],
+            [
+              -112.083,
+              33.4805
+            ],
+            [
+              -112.0965,
+              33.4805
+            ],
+            [
+              -112.0965,
+              33.466
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Papago Park Boundary (Phoenix Section)",
+        "zone_type": "Desert Preserve & Recreation",
+        "area_sq_mi": 2.34,
+        "description": "Red sandstone buttes, Phoenix Zoo, Desert Botanical Garden, and golf course."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.961,
+              33.4485
+            ],
+            [
+              -111.939,
+              33.4485
+            ],
+            [
+              -111.939,
+              33.4685
+            ],
+            [
+              -111.961,
+              33.4685
+            ],
+            [
+              -111.961,
+              33.4485
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Phoenix Sky Harbor International Airport",
+        "zone_type": "Aviation & Transportation Hub",
+        "area_sq_mi": 5.3,
+        "description": "Primary commercial airport serving the Phoenix metropolitan area."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -112.035,
+              33.427
+            ],
+            [
+              -111.985,
+              33.427
+            ],
+            [
+              -111.985,
+              33.443
+            ],
+            [
+              -112.035,
+              33.443
+            ],
+            [
+              -112.035,
+              33.427
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "South Mountain Preserve (Central Section)",
+        "zone_type": "Municipal Mountain Preserve",
+        "area_sq_mi": 12.8,
+        "description": "One of the largest municipally managed parks in the United States."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -112.105,
+              33.325
+            ],
+            [
+              -112.025,
+              33.325
+            ],
+            [
+              -112.025,
+              33.362
+            ],
+            [
+              -112.105,
+              33.362
+            ],
+            [
+              -112.105,
+              33.325
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Biltmore / Camelback East Core",
+        "zone_type": "Commercial & Hospitality District",
+        "area_sq_mi": 2.1,
+        "description": "Major financial, retail, and resort district centered around 24th St & Camelback."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -112.0385,
+              33.505
+            ],
+            [
+              -112.0125,
+              33.505
+            ],
+            [
+              -112.0125,
+              33.524
+            ],
+            [
+              -112.0385,
+              33.524
+            ],
+            [
+              -112.0385,
+              33.505
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Piestewa Peak / Phoenix Mountains Preserve",
+        "zone_type": "Mountain Preserve",
+        "area_sq_mi": 3.85,
+        "description": "Protected Sonoran Desert mountain open space in north-central Phoenix."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -112.035,
+              33.535
+            ],
+            [
+              -112.002,
+              33.535
+            ],
+            [
+              -112.002,
+              33.562
+            ],
+            [
+              -112.035,
+              33.562
+            ],
+            [
+              -112.035,
+              33.535
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "Warehouse District (South Downtown)",
+        "zone_type": "Industrial & Tech Innovation District",
+        "area_sq_mi": 0.78,
+        "description": "Historic brick warehouses redeveloped into creative offices and event venues."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -112.0825,
+              33.4375
+            ],
+            [
+              -112.065,
+              33.4375
+            ],
+            [
+              -112.065,
+              33.4448
+            ],
+            [
+              -112.0825,
+              33.4448
+            ],
+            [
+              -112.0825,
+              33.4375
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
