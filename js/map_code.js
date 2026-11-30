@@ -8,6 +8,10 @@
 // Create a Leaflet map in the "map" div
 // setView([lat, lon], zoom)
 const map = L.map('map').setView([33.4484, -112.0740], 12);
+const districtPane = map.createPane('districtPane');
+districtPane.style.zIndex = '350';
+const bikewaysPane = map.createPane('bikewaysPane');
+bikewaysPane.style.zIndex = '420';
 const pointsPane = map.createPane('pointsPane');
 pointsPane.style.zIndex = '450';
 
@@ -45,9 +49,9 @@ const polygonLayer = L.layerGroup().addTo(map);
 
 // UI control to toggle layers
 L.control.layers(null, {
-  'Libraries': pointLayer,
+  'Council Districts': polygonLayer,
   'Bikeways': lineLayer,
-  'Parks': polygonLayer
+  'Libraries': pointLayer
 }).addTo(map);
 
 
@@ -92,15 +96,21 @@ fetch('data/STR_Bikeways.geojson')
   .then(res => res.json())
   .then(data => {L.geoJSON(data, {
 
+      pane: 'bikewaysPane',
+
       // Style lines
       style: function(feature) {
         return {
           color: '#1b9e77',
-          weight: 3,
-          dashArray: '1, 6',
+          weight: 4,
+          dashArray: '3, 6',
           lineCap: 'round'
         };
       },
+      // Add popups
+      onEachFeature: function(feature, layer) {
+        layer.bindPopup(`<strong>Bikeway</strong>`);
+      }
     }).addTo(lineLayer);
 
   })
@@ -130,6 +140,7 @@ fetch('data/Council_District.geojson')
     // Add polygon and immediately fit to its bounds
 map.fitBounds(
   L.geoJSON(data, {
+  pane: 'districtPane',
     style: function(feature) {
       return {
         color: '#000000',
@@ -140,7 +151,7 @@ map.fitBounds(
     },
     onEachFeature: function(feature, layer) {
       const district = feature.properties.DISTRICT || 'Unknown';
-      layer.bindPopup(`<strong>Council District: ${district}</strong>`);
+      layer.bindPopup(`<strong>Council District:</strong> ${district}`);
     }
   })
   .addTo(polygonLayer)
