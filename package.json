@@ -2,6 +2,6 @@
   "name": "web-mapping-leaflet",
   "version": "1.0.0",
   "scripts": {
-    "start": "npx http-server ."
+    "start": "npx http-server . -c-1"
   }
 }

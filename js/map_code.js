@@ -8,6 +8,8 @@
 // Create a Leaflet map in the "map" div
 // setView([lat, lon], zoom)
 const map = L.map('map').setView([33.4484, -112.0740], 12);
+const pointsPane = map.createPane('pointsPane');
+pointsPane.style.zIndex = '450';
 
 
 // ============================================
@@ -60,6 +62,7 @@ fetch('data/Libraries.geojson')
       // Style points as circle markers
       pointToLayer: function(feature, latlng) {
         return L.circleMarker(latlng, {
+          pane: 'pointsPane',
           radius: 10,
           fillColor: '#d90283',
           color: '#ffffff',
