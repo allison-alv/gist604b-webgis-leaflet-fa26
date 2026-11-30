@@ -96,7 +96,9 @@ fetch('data/STR_Bikeways.geojson')
       style: function(feature) {
         return {
           color: '#1b9e77',
-          weight: 3
+          weight: 3,
+          dashArray: '1, 6',
+          lineCap: 'round'
         };
       },
     }).addTo(lineLayer);
@@ -126,20 +128,23 @@ fetch('data/Council_District.geojson')
   .then(data => {
 
     // Add polygon and immediately fit to its bounds
-    map.fitBounds(
-      L.geoJSON(data, {
-        style: function(feature) {
-          return {
-            color: '#000000',
-            weight: 2,
-            fillColor: districtColors[feature.properties.DISTRICT] || '#999999',
-            fillOpacity: 0.3
-          };
-        }
-      })
-      .addTo(polygonLayer)
-      .getBounds()
-    );
-
+map.fitBounds(
+  L.geoJSON(data, {
+    style: function(feature) {
+      return {
+        color: '#000000',
+        weight: 2,
+        fillColor: districtColors[feature.properties.DISTRICT] || '#999999',
+        fillOpacity: 0.4
+      };
+    },
+    onEachFeature: function(feature, layer) {
+      const district = feature.properties.DISTRICT || 'Unknown';
+      layer.bindPopup(`<strong>Council District: ${district}</strong>`);
+    }
+  })
+  .addTo(polygonLayer)
+  .getBounds()
+  );
   })
   .catch(err => console.error('Error loading boundary:', err));
