@@ -7,7 +7,7 @@
 
 // Create a Leaflet map in the "map" div
 // setView([lat, lon], zoom)
-const map = L.map('map').setView([32.2226, -110.9747], 12);
+const map = L.map('map').setView([33.4484, -112.0740], 12);
 
 
 // ============================================
@@ -84,7 +84,7 @@ fetch('data/Libraries.geojson')
 // ============================================
 // Step 6: Load line data (Bikeways)
 // ============================================
-fetch('data/STR_bikeways.geojson')
+fetch('data/STR_Bikeways.geojson')
   .then(res => res.json())
   .then(data => {L.geoJSON(data, {
 
@@ -106,7 +106,7 @@ fetch('data/STR_bikeways.geojson')
 // Step 7: Load polygon data (Boundary)
 // ============================================
 
-fetch('data/Council_Districts.geojson')
+fetch('data/Council_District.geojson')
   .then(res => res.json())
   .then(data => {
 
