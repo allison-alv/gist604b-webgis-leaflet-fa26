@@ -1,0 +1,155 @@
+/* ============================================
+   Global page styling (dark theme)
+   ============================================ */
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #000000;   /* black background */
+  color: #ffffff;              /* default text = white */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+  margin: 0;
+}
+
+/* Paragraphs */
+p {
+  color: #ffffff;
+  margin: 0;
+}
+
+/* Header */
+#page-title {
+  height: 50px;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000000;
+  border-bottom: 1px solid #262626;
+}
+
+#page-title h1 {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+/* Footer */
+#page-footer {
+  height: 40px;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  background-color: #000000;
+  border-top: 1px solid #262626;
+}
+
+/* ============================================
+   Map layout
+   ============================================ */
+
+#map {
+  width: 100%;
+  height: calc(100vh - 90px); /* 50px header + 40px footer */
+  background-color: #111111;
+}
+
+/* ============================================
+   Leaflet popups & layer switcher (dark theme)
+   ============================================ */
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background-color: #141414;
+  color: #ffffff;
+  border: 1px solid #383838;
+}
+
+.leaflet-popup-content {
+  margin: 0.65rem 0.85rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.leaflet-popup-content strong {
+  color: #90e0ef;
+}
+
+.leaflet-control-layers {
+  background-color: #141414;
+  color: #ffffff;
+  border: 1px solid #383838;
+}
+
+.leaflet-control-layers-toggle {
+  filter: invert(1);
+}
+
+.leaflet-control-scale-line {
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #ffffff;
+  border-color: #888888;
+}
+
+/* ============================================
+   Legend styling (Parks, Bikeways & Transit Stops)
+   ============================================ */
+
+.map-legend {
+  background-color: rgba(20, 20, 20, 0.92);
+  color: #ffffff;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #383838;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.map-legend .legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* City Parks polygon swatch */
+.map-legend .swatch-park {
+  width: 14px;
+  height: 14px;
+  background-color: rgba(82, 183, 136, 0.45);
+  border: 2px solid #2d6a4f;
+  display: inline-block;
+}
+
+/* City Bikeways line swatch */
+.map-legend .swatch-bikeway {
+  width: 16px;
+  height: 3px;
+  background-color: #1b9e77;
+  display: inline-block;
+}
+
+/* Light Rail & Bus Stop point swatches */
+.map-legend .swatch-rail {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: #b2182b;
+  border: 1.5px solid #ffffff;
+  display: inline-block;
+}
+
+.map-legend .swatch-bus {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #2166ac;
+  border: 1.5px solid #ffffff;
+  display: inline-block;
+}
