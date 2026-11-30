@@ -64,14 +64,15 @@ fetch('data/Libraries.geojson')
           fillColor: '#d90283',
           color: '#ffffff',
           weight: 1,
-          fillOpacity: 0.5
+          fillOpacity: 0.75
         });
       },
 
       // Add popups
       onEachFeature: function(feature, layer) {
         const name = feature.properties.PlaceName || 'Library';
-        layer.bindPopup(`<strong>${name}</strong>`);
+        const address = feature.properties.AddressFull || 'Address unavailable';
+        layer.bindPopup(`<strong>${name}</strong><br>${address}`);
       }
 
     }).addTo(pointLayer);
