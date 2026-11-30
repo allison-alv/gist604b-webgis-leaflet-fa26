@@ -79,7 +79,7 @@ fetch('data/Libraries.geojson')
       onEachFeature: function(feature, layer) {
         const name = feature.properties.PlaceName || 'Library';
         const address = feature.properties.AddressFull || 'Address unavailable';
-        layer.bindPopup(`<strong>${name}</strong><br>${address}`);
+        layer.bindPopup(`<strong>${name}</strong><br> <strong>Address:</strong> ${address}`);
       }
 
     }).addTo(pointLayer);
