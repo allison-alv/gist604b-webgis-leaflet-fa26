@@ -110,6 +110,17 @@ fetch('data/STR_Bikeways.geojson')
 // Step 7: Load polygon data (Boundary)
 // ============================================
 
+const districtColors = {
+  '1': '#e41a1c',
+  '2': '#377eb8',
+  '3': '#4daf4a',
+  '4': '#984ea3',
+  '5': '#ff7f00',
+  '6': '#a65628',
+  '7': '#f781bf',
+  '8': '#17becf'
+};
+
 fetch('data/Council_District.geojson')
   .then(res => res.json())
   .then(data => {
@@ -117,11 +128,12 @@ fetch('data/Council_District.geojson')
     // Add polygon and immediately fit to its bounds
     map.fitBounds(
       L.geoJSON(data, {
-        style: function() {
+        style: function(feature) {
           return {
-            color: '#7570b3',
-            weight: 3,
-            fill: false
+            color: '#000000',
+            weight: 2,
+            fillColor: districtColors[feature.properties.DISTRICT] || '#999999',
+            fillOpacity: 0.3
           };
         }
       })
