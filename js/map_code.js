@@ -60,17 +60,17 @@ fetch('data/Libraries.geojson')
       // Style points as circle markers
       pointToLayer: function(feature, latlng) {
         return L.circleMarker(latlng, {
-          radius: 6,
-          fillColor: '#d95f02',
+          radius: 10,
+          fillColor: '#d90283',
           color: '#ffffff',
           weight: 1,
-          fillOpacity: 0.9
+          fillOpacity: 0.5
         });
       },
 
       // Add popups
       onEachFeature: function(feature, layer) {
-        const name = feature.properties.name || 'Library';
+        const name = feature.properties.PlaceName || 'Library';
         layer.bindPopup(`<strong>${name}</strong>`);
       }
 
